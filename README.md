@@ -38,22 +38,22 @@ Total: **1,515,380** lines of code across **2452** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 109,270 · **Forks**: 15,027 · **Open issues**: 14,717 · **Contributors**: 716
+- **Stars**: 109,342 · **Forks**: 15,038 · **Open issues**: 14,727 · **Contributors**: 716
 
 ## Totals (cumulative)
 
-- **Releases**: 699 · **Merged PRs**: 6931 · **Open PRs**: 267 · **Closed issues**: 14232 · **Open issues**: 485 · **Commits**: 6648
+- **Releases**: 699 · **Merged PRs**: 6931 · **Open PRs**: 274 · **Closed issues**: 14235 · **Open issues**: 492 · **Commits**: 6648
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 22 | 82 | 87 | 28 | 118 | 86 |
-| last60d | 2026-09-29 | 58 | 190 | 129 | 79 | 208 | 197 |
-| 90d | 2026-08-30 | 95 | 255 | 149 | 173 | 249 | 257 |
-| last180d | 2026-06-01 | 100 | 425 | 194 | 647 | 296 | 412 |
-| 360d | 2025-12-03 | 100 | 3234 | 267 | 6919 | 453 | 3115 |
-| last720d | 2024-12-08 | 100 | 6931 | 267 | 14038 | 482 | 6648 |
+| 30d | 2026-10-30 | 22 | 78 | 93 | 27 | 125 | 61 |
+| last60d | 2026-09-30 | 55 | 184 | 135 | 78 | 214 | 178 |
+| 90d | 2026-08-31 | 94 | 255 | 156 | 168 | 256 | 246 |
+| last180d | 2026-06-02 | 100 | 423 | 201 | 639 | 303 | 404 |
+| 360d | 2025-12-04 | 100 | 3220 | 274 | 6876 | 459 | 3037 |
+| last720d | 2024-12-09 | 100 | 6931 | 274 | 14041 | 489 | 6648 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:59:39Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:05:33Z._
