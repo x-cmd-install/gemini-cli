@@ -32,28 +32,28 @@ Total: **1,516,580** lines of code across **2455** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.72.0` (2026-12-02)
+- **Latest**: `v0.73.0-nightly.20261204.gd2d10b90a` (2026-12-02)
 - **Last commit**: 2026-12-02
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 109,531 · **Forks**: 15,068 · **Open issues**: 14,752 · **Contributors**: 718
+- **Stars**: 109,573 · **Forks**: 15,073 · **Open issues**: 14,753 · **Contributors**: 718
 
 ## Totals (cumulative)
 
-- **Releases**: 705 · **Merged PRs**: 6935 · **Open PRs**: 285 · **Closed issues**: 14245 · **Open issues**: 507 · **Commits**: 6651
+- **Releases**: 707 · **Merged PRs**: 6937 · **Open PRs**: 280 · **Closed issues**: 14249 · **Open issues**: 504 · **Commits**: 6651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 24 | 75 | 97 | 23 | 135 | 64 |
-| last60d | 2026-10-04 | 57 | 183 | 147 | 68 | 230 | 181 |
-| 90d | 2026-09-04 | 95 | 248 | 167 | 158 | 270 | 249 |
-| last180d | 2026-06-06 | 100 | 417 | 204 | 617 | 318 | 407 |
-| 360d | 2025-12-08 | 100 | 3180 | 285 | 6788 | 472 | 3040 |
-| last720d | 2024-12-13 | 100 | 6935 | 285 | 14051 | 504 | 6651 |
+| 30d | 2026-11-04 | 25 | 66 | 92 | 25 | 130 | 64 |
+| last60d | 2026-10-05 | 59 | 181 | 143 | 69 | 229 | 181 |
+| 90d | 2026-09-05 | 96 | 250 | 162 | 159 | 269 | 249 |
+| last180d | 2026-06-07 | 100 | 419 | 199 | 609 | 315 | 407 |
+| 360d | 2025-12-09 | 100 | 3163 | 280 | 6707 | 469 | 3040 |
+| last720d | 2024-12-14 | 100 | 6937 | 280 | 14055 | 501 | 6651 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:18:00Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:26:57Z._
