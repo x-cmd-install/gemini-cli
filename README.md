@@ -32,28 +32,28 @@ Total: **1,516,526** lines of code across **2455** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.73.0-nightly.20261205.g8ba1fdb29` (2026-12-02)
+- **Latest**: `v0.73.0-nightly.20261206.g8ba1fdb29` (2026-12-02)
 - **Last commit**: 2026-12-04
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 109,638 · **Forks**: 15,084 · **Open issues**: 14,760 · **Contributors**: 718
+- **Stars**: 109,679 · **Forks**: 15,095 · **Open issues**: 14,769 · **Contributors**: 718
 
 ## Totals (cumulative)
 
-- **Releases**: 708 · **Merged PRs**: 6939 · **Open PRs**: 287 · **Closed issues**: 14250 · **Open issues**: 510 · **Commits**: 6653
+- **Releases**: 709 · **Merged PRs**: 6939 · **Open PRs**: 289 · **Closed issues**: 14252 · **Open issues**: 517 · **Commits**: 6653
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 23 | 62 | 100 | 26 | 132 | 0 |
-| last60d | 2026-10-06 | 59 | 178 | 148 | 66 | 235 | 0 |
-| 90d | 2026-09-06 | 96 | 252 | 169 | 157 | 275 | 0 |
-| last180d | 2026-06-08 | 100 | 418 | 206 | 603 | 321 | 0 |
-| 360d | 2025-12-10 | 100 | 3153 | 287 | 6684 | 475 | 0 |
-| last720d | 2024-12-15 | 100 | 6939 | 287 | 14056 | 507 | 6653 |
+| 30d | 2026-11-06 | 24 | 52 | 105 | 25 | 137 | 0 |
+| last60d | 2026-10-07 | 57 | 175 | 152 | 66 | 243 | 0 |
+| 90d | 2026-09-07 | 96 | 252 | 171 | 156 | 280 | 0 |
+| last180d | 2026-06-09 | 100 | 412 | 206 | 596 | 328 | 0 |
+| 360d | 2025-12-11 | 100 | 3144 | 289 | 6661 | 482 | 0 |
+| last720d | 2024-12-16 | 100 | 6939 | 289 | 14058 | 514 | 6653 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:17:21Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:10:25Z._
