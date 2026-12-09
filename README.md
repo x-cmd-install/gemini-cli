@@ -32,45 +32,36 @@ Total: **1,517,271** lines of code across **2457** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.73.0-nightly.20261208.g1de1add13` (2026-12-07)
+- **Latest**: `v0.73.0-nightly.20261209.g47337ee16` (2026-12-08)
 - **Last commit**: 2026-12-08
-- **Assets in release**: 1
+- **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 109,771 · **Forks**: 15,113 · **Open issues**: 14,778 · **Contributors**: 718
+- **Stars**: 109,813 · **Forks**: 15,131 · **Open issues**: 14,787 · **Contributors**: 718
 
 ## Totals (cumulative)
 
-- **Releases**: 712 · **Merged PRs**: 6941 · **Open PRs**: 291 · **Closed issues**: 14254 · **Open issues**: 524 · **Commits**: 6655
+- **Releases**: 715 · **Merged PRs**: 6941 · **Open PRs**: 300 · **Closed issues**: 14265 · **Open issues**: 522 · **Commits**: 6655
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 27 | 54 | 108 | 24 | 142 | 36 |
-| last60d | 2026-10-09 | 58 | 172 | 153 | 63 | 243 | 164 |
-| 90d | 2026-09-09 | 95 | 249 | 173 | 154 | 287 | 244 |
-| last180d | 2026-06-11 | 100 | 411 | 205 | 583 | 336 | 399 |
-| 360d | 2025-12-13 | 100 | 3119 | 291 | 6611 | 488 | 2980 |
-| last720d | 2024-12-18 | 100 | 6941 | 291 | 14060 | 521 | 6655 |
+| 30d | 2026-11-09 | 30 | 51 | 120 | 23 | 144 | 36 |
+| last60d | 2026-10-10 | 60 | 172 | 164 | 62 | 246 | 164 |
+| 90d | 2026-09-10 | 97 | 249 | 184 | 154 | 290 | 244 |
+| last180d | 2026-06-12 | 100 | 411 | 212 | 587 | 335 | 399 |
+| 360d | 2025-12-14 | 100 | 3118 | 300 | 6615 | 486 | 2980 |
+| last720d | 2024-12-19 | 100 | 6941 | 300 | 14071 | 519 | 6655 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gemini-cli-bundle.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.72.1/gemini-cli-bundle.zip) | 24.3 MiB | `other` |
-
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/gemini-cli). **6** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.71.1` | ⚠️ outdated |
-| Homebrew | `0.72.0` | ✅ latest |
-| Nix unstable | `0.47.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.71.1` | ⚠️ outdated |
+| [gemini-cli-bundle.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-cli-bundle.zip) | 20.3 MiB | `other` |
+| [gemini-darwin-arm64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-darwin-arm64-unsigned.zip) | 34.9 MiB | `native/darwin/arm64` |
+| [gemini-darwin-x64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-darwin-x64-unsigned.zip) | 36.3 MiB | `native/darwin/x64` |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:15:18Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:07:36Z._
