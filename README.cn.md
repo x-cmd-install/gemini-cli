@@ -14,12 +14,12 @@ x install gemini-cli
 
 ## 代码洞察
 
-合计: **1,528,220** 行代码（覆盖前 5 种语言、共 **2461** 个文件）。
+合计: **1,528,659** 行代码（覆盖前 5 种语言、共 **2461** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 868,919 | 0 | 0 | 58 |
-| TypeScript | 525,639 | 42,696 | 69,435 | 1811 |
+| TypeScript | 526,078 | 42,699 | 69,466 | 1811 |
 | Tsx | 109,486 | 6,404 | 13,727 | 425 |
 | JavaScript | 9,886 | 1,143 | 1,278 | 67 |
 | Svg | 6,953 | 0 | 0 | 100 |
@@ -32,36 +32,36 @@ x install gemini-cli
 
 ## 发布
 
-- **最新版本**: `v0.75.0-nightly.20261215.ga637190d5` (2026-12-08)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v0.76.0-nightly.20261216.g92fd5619b` (2026-12-15)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 110,001 · **Fork**: 15,163 · **开放 issue**: 14,824 · **贡献者**: 719
+- **Star**: 110,034 · **Fork**: 15,173 · **开放 issue**: 14,825 · **贡献者**: 720
 
 ## 累计统计
 
-- **发布数**: 722 · **已合并 PR**: 6958 · **开放 PR**: 328 · **已关闭 issue**: 14287 · **开放 issue**: 537 · **提交数**: 6671
+- **发布数**: 725 · **已合并 PR**: 6962 · **开放 PR**: 327 · **已关闭 issue**: 14301 · **开放 issue**: 524 · **提交数**: 6675
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 35 | 51 | 151 | 12 | 158 | 33 |
-| last60d | 2026-10-16 | 61 | 165 | 191 | 58 | 266 | 154 |
-| 90d | 2026-09-16 | 96 | 256 | 212 | 138 | 311 | 244 |
-| last180d | 2026-06-18 | 100 | 415 | 239 | 543 | 357 | 401 |
-| 360d | 2025-12-20 | 100 | 3068 | 328 | 6458 | 494 | 2947 |
-| last720d | 2024-12-25 | 100 | 6958 | 328 | 14093 | 534 | 6671 |
+| 30d | 2026-11-16 | 38 | 52 | 152 | 20 | 145 | 37 |
+| last60d | 2026-10-17 | 63 | 169 | 190 | 68 | 253 | 158 |
+| 90d | 2026-09-17 | 98 | 256 | 210 | 145 | 301 | 248 |
+| last180d | 2026-06-19 | 100 | 417 | 236 | 541 | 345 | 405 |
+| 360d | 2025-12-21 | 100 | 3070 | 327 | 6453 | 481 | 2951 |
+| last720d | 2024-12-26 | 100 | 6962 | 327 | 14107 | 521 | 6675 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gemini-cli-bundle.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-cli-bundle.zip) | 20.3 MiB | `other` |
-| [gemini-darwin-arm64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-darwin-arm64-unsigned.zip) | 34.9 MiB | `native/darwin/arm64` |
-| [gemini-darwin-x64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-darwin-x64-unsigned.zip) | 36.3 MiB | `native/darwin/x64` |
+| [gemini-cli-bundle.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.0/gemini-cli-bundle.zip) | 20.3 MiB | `other` |
+| [gemini-darwin-arm64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.0/gemini-darwin-arm64-unsigned.zip) | 34.9 MiB | `native/darwin/arm64` |
+| [gemini-darwin-x64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.0/gemini-darwin-x64-unsigned.zip) | 36.3 MiB | `native/darwin/x64` |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ gemini-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T20:33:48Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:58:58Z._
