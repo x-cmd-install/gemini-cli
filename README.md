@@ -14,14 +14,14 @@ x install gemini-cli
 
 ## Code insight
 
-Total: **1,528,659** lines of code across **2461** files in the top 5 languages.
+Total: **1,531,409** lines of code across **2462** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 868,919 | 0 | 0 | 58 |
-| TypeScript | 526,078 | 42,699 | 69,466 | 1811 |
-| Tsx | 109,486 | 6,404 | 13,727 | 425 |
-| JavaScript | 9,886 | 1,143 | 1,278 | 67 |
+| TypeScript | 528,819 | 42,795 | 69,769 | 1812 |
+| Tsx | 109,494 | 6,404 | 13,727 | 425 |
+| JavaScript | 9,887 | 1,143 | 1,278 | 67 |
 | Svg | 6,953 | 0 | 0 | 100 |
 
 ## Source
@@ -32,36 +32,34 @@ Total: **1,528,659** lines of code across **2461** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.76.0-nightly.20261216.g92fd5619b` (2026-12-15)
-- **Last commit**: 2026-12-16
-- **Assets in release**: 3
+- **Latest**: `v0.76.0-nightly.20261218.gd2cc59adf` (2026-12-17)
+- **Last commit**: 2026-12-17
+- **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 110,034 · **Forks**: 15,173 · **Open issues**: 14,825 · **Contributors**: 720
+- **Stars**: 110,049 · **Forks**: 15,174 · **Open issues**: 14,840 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 725 · **Merged PRs**: 6962 · **Open PRs**: 327 · **Closed issues**: 14301 · **Open issues**: 524 · **Commits**: 6675
+- **Releases**: 729 · **Merged PRs**: 6971 · **Open PRs**: 344 · **Closed issues**: 14308 · **Open issues**: 532 · **Commits**: 6682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 38 | 52 | 152 | 20 | 145 | 37 |
-| last60d | 2026-10-17 | 63 | 169 | 190 | 68 | 253 | 158 |
-| 90d | 2026-09-17 | 98 | 256 | 210 | 145 | 301 | 248 |
-| last180d | 2026-06-19 | 100 | 417 | 236 | 541 | 345 | 405 |
-| 360d | 2025-12-21 | 100 | 3070 | 327 | 6453 | 481 | 2951 |
-| last720d | 2024-12-26 | 100 | 6962 | 327 | 14107 | 521 | 6675 |
+| 30d | 2026-11-18 | 42 | 55 | 169 | 20 | 150 | 44 |
+| last60d | 2026-10-19 | 65 | 172 | 202 | 63 | 260 | 165 |
+| 90d | 2026-09-19 | 100 | 263 | 224 | 135 | 310 | 255 |
+| last180d | 2026-06-21 | 100 | 424 | 253 | 537 | 356 | 412 |
+| 360d | 2025-12-23 | 100 | 3060 | 344 | 6408 | 486 | 2958 |
+| last720d | 2024-12-28 | 100 | 6971 | 344 | 14114 | 530 | 6682 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gemini-cli-bundle.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.0/gemini-cli-bundle.zip) | 20.3 MiB | `other` |
-| [gemini-darwin-arm64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.0/gemini-darwin-arm64-unsigned.zip) | 34.9 MiB | `native/darwin/arm64` |
-| [gemini-darwin-x64-unsigned.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.0/gemini-darwin-x64-unsigned.zip) | 36.3 MiB | `native/darwin/x64` |
+| [gemini-cli-bundle.zip](https://github.com/google-gemini/gemini-cli/releases/download/v0.74.1/gemini-cli-bundle.zip) | 24.3 MiB | `other` |
 
 ## Improve this data
 
@@ -72,4 +70,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:58:57Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:02Z._
