@@ -14,13 +14,13 @@ x install gemini-cli
 
 ## Code insight
 
-Total: **1,531,409** lines of code across **2462** files in the top 5 languages.
+Total: **1,534,767** lines of code across **2465** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 868,919 | 0 | 0 | 58 |
-| TypeScript | 528,819 | 42,795 | 69,769 | 1812 |
-| Tsx | 109,494 | 6,404 | 13,727 | 425 |
+| TypeScript | 531,553 | 42,910 | 70,070 | 1814 |
+| Tsx | 110,118 | 6,424 | 13,804 | 426 |
 | JavaScript | 9,887 | 1,143 | 1,278 | 67 |
 | Svg | 6,953 | 0 | 0 | 100 |
 
@@ -33,27 +33,27 @@ Total: **1,531,409** lines of code across **2462** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.76.0-nightly.20261218.gd2cc59adf` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 110,049 · **Forks**: 15,174 · **Open issues**: 14,840 · **Contributors**: 720
+- **Stars**: 110,069 · **Forks**: 15,179 · **Open issues**: 14,844 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 729 · **Merged PRs**: 6971 · **Open PRs**: 344 · **Closed issues**: 14308 · **Open issues**: 532 · **Commits**: 6682
+- **Releases**: 729 · **Merged PRs**: 6974 · **Open PRs**: 339 · **Closed issues**: 14310 · **Open issues**: 534 · **Commits**: 6685
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 42 | 55 | 169 | 20 | 150 | 44 |
-| last60d | 2026-10-19 | 65 | 172 | 202 | 63 | 260 | 165 |
-| 90d | 2026-09-19 | 100 | 263 | 224 | 135 | 310 | 255 |
-| last180d | 2026-06-21 | 100 | 424 | 253 | 537 | 356 | 412 |
-| 360d | 2025-12-23 | 100 | 3060 | 344 | 6408 | 486 | 2958 |
-| last720d | 2024-12-28 | 100 | 6971 | 344 | 14114 | 530 | 6682 |
+| 30d | 2026-11-19 | 42 | 52 | 164 | 19 | 151 | 47 |
+| last60d | 2026-10-20 | 64 | 164 | 198 | 63 | 261 | 168 |
+| 90d | 2026-09-20 | 99 | 266 | 220 | 133 | 312 | 258 |
+| last180d | 2026-06-22 | 100 | 427 | 248 | 531 | 359 | 415 |
+| 360d | 2025-12-24 | 100 | 3061 | 339 | 6388 | 488 | 2961 |
+| last720d | 2024-12-29 | 100 | 6974 | 339 | 14116 | 532 | 6685 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:02Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:11:37Z._
