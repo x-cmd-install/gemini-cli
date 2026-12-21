@@ -38,22 +38,22 @@ Total: **1,534,767** lines of code across **2465** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 110,110 · **Forks**: 15,186 · **Open issues**: 14,850 · **Contributors**: 720
+- **Stars**: 110,153 · **Forks**: 15,194 · **Open issues**: 14,855 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 729 · **Merged PRs**: 6974 · **Open PRs**: 345 · **Closed issues**: 14311 · **Open issues**: 539 · **Commits**: 6685
+- **Releases**: 729 · **Merged PRs**: 6974 · **Open PRs**: 352 · **Closed issues**: 14311 · **Open issues**: 544 · **Commits**: 6685
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 38 | 50 | 170 | 19 | 150 | 47 |
-| last60d | 2026-10-21 | 61 | 161 | 203 | 62 | 264 | 168 |
-| 90d | 2026-09-21 | 98 | 264 | 226 | 133 | 317 | 258 |
-| last180d | 2026-06-23 | 100 | 425 | 254 | 524 | 364 | 415 |
-| 360d | 2025-12-25 | 100 | 3058 | 345 | 6363 | 492 | 2961 |
-| last720d | 2024-12-30 | 100 | 6974 | 345 | 14117 | 537 | 6685 |
+| 30d | 2026-11-21 | 37 | 50 | 178 | 19 | 151 | 37 |
+| last60d | 2026-10-22 | 60 | 158 | 211 | 62 | 265 | 141 |
+| 90d | 2026-09-22 | 97 | 259 | 233 | 131 | 322 | 242 |
+| last180d | 2026-06-24 | 100 | 422 | 261 | 517 | 369 | 404 |
+| 360d | 2025-12-26 | 100 | 3050 | 352 | 6342 | 497 | 2935 |
+| last720d | 2024-12-31 | 100 | 6974 | 352 | 14117 | 542 | 6685 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:41:28Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:18:09Z._
