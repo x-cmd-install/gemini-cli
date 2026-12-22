@@ -3,9 +3,9 @@
   srcname: gemini-cli
   binname: gemini-cli
   visiblename: gemini-cli
-  version: 0.71.1
-  origversion: 1:0.71.1-1
-  status: outdated
+  version: 0.74.1
+  origversion: 1:0.74.1-1
+  status: newest
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
     - Apache-2.0
@@ -43,7 +43,7 @@
 - repo: gentoo_ovl_guru
   srcname: dev-util/gemini-cli
   visiblename: dev-util/gemini-cli
-  version: 0.70.0
+  version: 0.72.0
   origversion: null
   status: legacy
   summary: Gemini CLI - a command-line AI workflow tool by Google
@@ -56,9 +56,9 @@
 - repo: gentoo_ovl_guru
   srcname: dev-util/gemini-cli
   visiblename: dev-util/gemini-cli
-  version: 0.72.0
+  version: 0.73.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Gemini CLI - a command-line AI workflow tool by Google
   maintainers:
     - vowstar@gmail.com
@@ -69,9 +69,9 @@
 - repo: homebrew
   srcname: gemini-cli
   visiblename: gemini-cli
-  version: 0.72.0
+  version: 0.74.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Interact with Google Gemini AI models from the command-line
 - repo: kali_rolling
   subrepo: main
@@ -103,7 +103,7 @@
 - repo: liguros_develop
   srcname: dev-util/gemini-cli
   visiblename: dev-util/gemini-cli
-  version: 0.70.0
+  version: 0.72.0
   origversion: null
   status: legacy
   summary: Gemini CLI - a command-line AI workflow tool by Google
@@ -116,9 +116,9 @@
 - repo: liguros_develop
   srcname: dev-util/gemini-cli
   visiblename: dev-util/gemini-cli
-  version: 0.72.0
+  version: 0.73.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Gemini CLI - a command-line AI workflow tool by Google
   maintainers:
     - vowstar@gmail.com
@@ -130,9 +130,9 @@
   srcname: llm/gemini-cli
   binname: gemini-cli
   visiblename: gemini-cli
-  version: 0.71.1
+  version: 0.74.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Use Google Gemini from your terminal
   maintainers:
     - breun@macports
@@ -146,8 +146,8 @@
   srcname: gemini-cli
   binname: gemini-cli
   visiblename: gemini-cli
-  version: 0.66.0
-  origversion: 1:0.66.0-1
+  version: 0.73.0
+  origversion: 1:0.73.0-1
   status: outdated
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
@@ -157,8 +157,8 @@
   srcname: gemini-cli
   binname: gemini-cli
   visiblename: gemini-cli
-  version: 0.71.1
-  origversion: 1:0.71.1-1
+  version: 0.73.0
+  origversion: 1:0.73.0-1
   status: outdated
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
@@ -168,9 +168,9 @@
   srcname: gemini-cli
   binname: gemini-cli
   visiblename: gemini-cli
-  version: 0.71.1
-  origversion: 1:0.71.1-1
-  status: outdated
+  version: 0.74.1
+  origversion: 1:0.74.1-1
+  status: newest
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
     - Apache-2.0
@@ -178,8 +178,8 @@
   srcname: mingw-w64-gemini-cli
   binname: mingw-w64-clang-x86_64-gemini-cli
   visiblename: mingw-w64-clang-x86_64-gemini-cli
-  version: 0.72.0
-  origversion: 0.72.0-1
+  version: 0.74.1
+  origversion: 0.74.1-1
   status: newest
   summary: An open-source AI agent that brings the power of Gemini directly into your terminal (mingw-w64)
   licenses:
@@ -188,8 +188,8 @@
   srcname: mingw-w64-gemini-cli
   binname: mingw-w64-clang-aarch64-gemini-cli
   visiblename: mingw-w64-clang-aarch64-gemini-cli
-  version: 0.72.0
-  origversion: 0.72.0-1
+  version: 0.74.1
+  origversion: 0.74.1-1
   status: newest
   summary: An open-source AI agent that brings the power of Gemini directly into your terminal (mingw-w64)
   licenses:
@@ -198,8 +198,8 @@
   srcname: mingw-w64-gemini-cli
   binname: mingw-w64-ucrt-x86_64-gemini-cli
   visiblename: mingw-w64-ucrt-x86_64-gemini-cli
-  version: 0.72.0
-  origversion: 0.72.0-1
+  version: 0.74.1
+  origversion: 0.74.1-1
   status: newest
   summary: An open-source AI agent that brings the power of Gemini directly into your terminal (mingw-w64)
   licenses:
@@ -274,8 +274,8 @@
   binnames:
     - gemini-cli
   visiblename: gemini-cli
-  version: 0.71.1
-  origversion: 0.71.1-1.1
+  version: 0.73.0
+  origversion: 0.73.0-1.1
   status: outdated
   summary: An AI agent that brings the power of Gemini directly into your terminal
   licenses:
