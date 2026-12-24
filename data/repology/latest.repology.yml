@@ -9,6 +9,17 @@
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
     - Apache-2.0
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: gemini-cli
+  binname: gemini-cli
+  visiblename: gemini-cli
+  version: 0.73.0
+  origversion: 1:0.73.0-1
+  status: outdated
+  summary: Open-source AI agent that brings the power of Gemini directly into your terminal
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: gemini-cli-git
   binname: gemini-cli-git
@@ -141,25 +152,14 @@
     - Apache-2
   categories:
     - llm
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: gemini-cli
-  binname: gemini-cli
-  visiblename: gemini-cli
-  version: 0.73.0
-  origversion: 1:0.73.0-1
-  status: outdated
-  summary: Open-source AI agent that brings the power of Gemini directly into your terminal
-  licenses:
-    - Apache-2.0
 - repo: manjaro_testing
   subrepo: extra
   srcname: gemini-cli
   binname: gemini-cli
   visiblename: gemini-cli
-  version: 0.73.0
-  origversion: 1:0.73.0-1
-  status: outdated
+  version: 0.74.1
+  origversion: 1:0.74.1-1
+  status: newest
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
     - Apache-2.0
@@ -274,11 +274,23 @@
   binnames:
     - gemini-cli
   visiblename: gemini-cli
-  version: 0.73.0
-  origversion: 0.73.0-1.1
-  status: outdated
+  version: 0.74.1
+  origversion: 0.74.1-1.1
+  status: newest
   summary: An AI agent that brings the power of Gemini directly into your terminal
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: gemini-cli-git
+  binname: gemini-cli-git
+  visiblename: gemini-cli-git
+  version: r5876.g3061555d28
+  origversion: 1:r5876.g3061555d28-1
+  status: rolling
+  summary: An open-source AI agent that brings the power of Gemini directly into your terminal (git version)
+  maintainers:
+    - viridivn@aur
+  licenses:
+    - Apache-2.0
