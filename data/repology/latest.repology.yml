@@ -9,17 +9,6 @@
   summary: Open-source AI agent that brings the power of Gemini directly into your terminal
   licenses:
     - Apache-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: gemini-cli
-  binname: gemini-cli
-  visiblename: gemini-cli
-  version: 0.73.0
-  origversion: 1:0.73.0-1
-  status: outdated
-  summary: Open-source AI agent that brings the power of Gemini directly into your terminal
-  licenses:
-    - Apache-2.0
 - repo: aur
   srcname: gemini-cli-git
   binname: gemini-cli-git
@@ -54,9 +43,9 @@
 - repo: gentoo_ovl_guru
   srcname: dev-util/gemini-cli
   visiblename: dev-util/gemini-cli
-  version: 0.72.0
+  version: 0.74.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Gemini CLI - a command-line AI workflow tool by Google
   maintainers:
     - vowstar@gmail.com
@@ -69,7 +58,7 @@
   visiblename: dev-util/gemini-cli
   version: 0.73.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Gemini CLI - a command-line AI workflow tool by Google
   maintainers:
     - vowstar@gmail.com
@@ -114,9 +103,9 @@
 - repo: liguros_develop
   srcname: dev-util/gemini-cli
   visiblename: dev-util/gemini-cli
-  version: 0.72.0
+  version: 0.74.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Gemini CLI - a command-line AI workflow tool by Google
   maintainers:
     - vowstar@gmail.com
@@ -129,7 +118,7 @@
   visiblename: dev-util/gemini-cli
   version: 0.73.0
   origversion: null
-  status: outdated
+  status: legacy
   summary: Gemini CLI - a command-line AI workflow tool by Google
   maintainers:
     - vowstar@gmail.com
@@ -152,6 +141,17 @@
     - Apache-2
   categories:
     - llm
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: gemini-cli
+  binname: gemini-cli
+  visiblename: gemini-cli
+  version: 0.73.0
+  origversion: 1:0.73.0-1
+  status: outdated
+  summary: Open-source AI agent that brings the power of Gemini directly into your terminal
+  licenses:
+    - Apache-2.0
 - repo: manjaro_testing
   subrepo: extra
   srcname: gemini-cli
