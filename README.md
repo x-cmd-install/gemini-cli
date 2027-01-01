@@ -32,28 +32,28 @@ Total: **1,537,697** lines of code across **2467** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.76.0-nightly.20261230.g4b0312ccb` (2026-12-17)
+- **Latest**: `v0.76.0-nightly.20270101.g4b0312ccb` (2026-12-17)
 - **Last commit**: 2026-12-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 110,468 · **Forks**: 15,278 · **Open issues**: 14,932 · **Contributors**: 721
+- **Stars**: 110,500 · **Forks**: 15,287 · **Open issues**: 14,934 · **Contributors**: 721
 
 ## Totals (cumulative)
 
-- **Releases**: 730 · **Merged PRs**: 6980 · **Open PRs**: 361 · **Closed issues**: 14332 · **Open issues**: 600 · **Commits**: 6691
+- **Releases**: 731 · **Merged PRs**: 6980 · **Open PRs**: 350 · **Closed issues**: 14333 · **Open issues**: 601 · **Commits**: 6691
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 30 | 44 | 180 | 5 | 181 | 40 |
-| last60d | 2026-11-01 | 51 | 126 | 208 | 43 | 306 | 116 |
-| 90d | 2026-10-02 | 84 | 228 | 239 | 107 | 380 | 229 |
-| last180d | 2026-07-04 | 100 | 417 | 269 | 495 | 425 | 404 |
-| 360d | 2026-01-05 | 100 | 2970 | 361 | 6182 | 551 | 2849 |
-| last720d | 2025-01-10 | 100 | 6980 | 361 | 14138 | 598 | 6691 |
+| 30d | 2026-12-02 | 29 | 43 | 165 | 5 | 180 | 40 |
+| last60d | 2026-11-02 | 51 | 125 | 194 | 42 | 304 | 116 |
+| 90d | 2026-10-03 | 84 | 228 | 228 | 106 | 381 | 229 |
+| last180d | 2026-07-05 | 100 | 417 | 258 | 476 | 425 | 404 |
+| 360d | 2026-01-06 | 100 | 2943 | 350 | 6129 | 550 | 2849 |
+| last720d | 2025-01-11 | 100 | 6980 | 350 | 14139 | 599 | 6691 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for gemini-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:19:46Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:38:21Z._
