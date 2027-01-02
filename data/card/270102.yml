@@ -1,0 +1,182 @@
+about:
+  description: "An open-source AI agent that brings the power of Gemini directly into your terminal."
+  license: Apache-2.0
+  homepage: https://geminicli.com
+  head: 4b0312c
+  archived: false
+  latestVersion: "v0.76.0-nightly.20270102.g4b0312ccb"
+  latestRelease: "v0.74.1"
+  latestPrerelease: "v0.76.0-nightly.20270102.g4b0312ccb"
+  collectedAt: 2027-01-02T07:13:17Z
+timeline:
+  created: 2025-04-17
+  lastCommit: 2026-12-30
+  lastVersion: 2027-01-02
+  lastRelease: 2026-12-17
+  lastPrerelease: 2027-01-02
+popularity:
+  star: 110529
+  watcher: 583
+  fork: 15296
+  release: 732
+  contributor: 721
+  pullRequest: 13962
+  issue: 14934
+language:
+  TypeScript: 24414977
+  JavaScript: 397966
+  Python: 221907
+  Shell: 31159
+  C#: 24798
+  Dockerfile: 10119
+  HTML: 5474
+  Makefile: 1336
+totalBytes: 25107736
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 27
+    mergedPR: 39
+    openPR: 163
+    closedIssue: 4
+    openIssue: 179
+    commit: 40
+  last60d:
+    since: 2026-11-03
+    release: 51
+    mergedPR: 119
+    openPR: 191
+    closedIssue: 41
+    openIssue: 301
+    commit: 116
+  last90d:
+    since: 2026-10-04
+    release: 84
+    mergedPR: 228
+    openPR: 227
+    closedIssue: 102
+    openIssue: 381
+    commit: 229
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 416
+    openPR: 257
+    closedIssue: 475
+    openIssue: 425
+    commit: 404
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 2916
+    openPR: 349
+    closedIssue: 6097
+    openIssue: 550
+    commit: 2849
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 6980
+    openPR: 349
+    closedIssue: 14139
+    openIssue: 599
+    commit: 6691
+total:
+  release: 732
+  mergedPR: 6980
+  openPR: 349
+  closedIssue: 14333
+  openIssue: 601
+  commit: 6691
+---
+path: /home/runner/.x-repo/github.com/google-gemini/gemini-cli
+collectedAt: 2027-01-02T07:13:33Z
+loc:
+  Json:
+    code: 868921
+    comments: 0
+    blanks: 0
+    files: 58
+  TypeScript:
+    code: 533880
+    comments: 42997
+    blanks: 70160
+    files: 1815
+  Tsx:
+    code: 110118
+    comments: 6424
+    blanks: 13804
+    files: 426
+  JavaScript:
+    code: 10488
+    comments: 1169
+    blanks: 1325
+    files: 68
+  Svg:
+    code: 6953
+    comments: 0
+    blanks: 0
+    files: 100
+  Python:
+    code: 4794
+    comments: 159
+    blanks: 905
+    files: 49
+  Toml:
+    code: 815
+    comments: 173
+    blanks: 67
+    files: 24
+  Sh:
+    code: 641
+    comments: 115
+    blanks: 134
+    files: 9
+  CSharp:
+    code: 461
+    comments: 28
+    blanks: 79
+    files: 1
+  Yaml:
+    code: 240
+    comments: 8
+    blanks: 10
+    files: 4
+  Html:
+    code: 170
+    comments: 0
+    blanks: 0
+    files: 8
+  Dockerfile:
+    code: 161
+    comments: 38
+    blanks: 36
+    files: 6
+  Makefile:
+    code: 42
+    comments: 1
+    blanks: 16
+    files: 1
+  Ini:
+    code: 13
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 20100
+    blanks: 6899
+    files: 156
+  Text:
+    code: 0
+    comments: 1922
+    blanks: 672
+    files: 6
+total:
+  code: 1541469
+  comments: 73668
+  blanks: 94360
+  files: 2732
+---
+
+---
